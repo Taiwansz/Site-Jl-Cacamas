@@ -2,7 +2,72 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/sobre-nos",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/sobre-nos/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/galeria",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/galeria/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/contato",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/contato/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/politica-deprivacidade",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/politica-deprivacidade/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/author/jllocacao",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/author/jllocacao/",
+      "destination": "/",
+      "permanent": true
+    }
+  ],
   "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+      ]
+    },
+    {
+      "source": "/index.html",
+      "headers": [
+        { "key": "Cache-Control", "value": "no-cache" }
+      ]
+    },
     {
       "source": "/assets/models/(.*)\\.glb",
       "headers": [
